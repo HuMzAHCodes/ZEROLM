@@ -1,0 +1,21 @@
+fastapi
+uvicorn[standard]
+gunicorn
+python-dotenv
+langchain-mistralai
+langchain-community
+langchain-core
+sqlalchemy
+psycopg2-binary
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+pydantic[email]
+email-validator
+requests
+pydantic-settings>=2.0.0
+langgraph
+duckduckgo-search
+ddgs
+# tensorflow (Not available for Python 3.14 yet, using mock fallback in tools.py)
+Pillow
